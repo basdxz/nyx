@@ -45,7 +45,7 @@ gitOverride (current: {
   versionNyxPath = "pkgs/mesa-git/version.json";
   fetcher = "fetchFromGitHub";
   fetcherData = {
-    owner = "chaotic-cx";
+    owner = "basdxz";
     repo = "mesa-mirror";
   };
   withUpdateScript = !is32bit;
